@@ -1,0 +1,8 @@
+{
+  "name": "karanchavda511-profile",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "sharp": "^0.35.6" }
+}

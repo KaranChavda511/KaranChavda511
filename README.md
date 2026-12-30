@@ -1,66 +1,55 @@
-![MasterHead](https://64.media.tumblr.com/61d4fea89f86eb4cb5a7e616d9cd4832/tumblr_owi25v6uAo1r4gsiio1_1280.gif)
-<hr>
-<h1 align="center">Hi 👋, I'm Karan Chavda</h1>
-<h3 align="center">A passionate full-stack web developer from Gujarat, India</h3>
-<hr style="height:30">
-<!-- <img align="right" alt="Coding" width="295" src="https://github.com/DhrumitPanchal/DhrumitPanchal/assets/118439793/6d2c91bc-ddf2-449f-b431-8173c5e53b44">
- -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=KaranChavda511l&label=Profile%20views&color=0e75b6&style=flat" alt="dhrumitpanchal" /> </p>
+<a href="https://karan-portfolio-six-rosy.vercel.app">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/header-phone.svg">
+    <img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/header.svg" width="100%" alt="Karan Chavda, software developer in Ahmedabad, India. Full-stack web products and the AI agents inside them.">
+  </picture>
+</a>
+<br><br>
 
-- 🌱 I’m currently learning **Backend Devlopment**
+I build MCP servers, search that answers with its source, automation and payments, from the database to the screen.
+Every project has its own page with the problem, what I built and why.
 
-- 👨‍💻 All of my projects are available at [My GitHub](https://github.com/KaranChavda511)
+**[See my portfolio](https://karan-portfolio-six-rosy.vercel.app)** &nbsp; [Résumé](https://karan-portfolio-six-rosy.vercel.app/karan-chavda-resume.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/karan-chavda-6598052a7) &nbsp; [Email](mailto:chavdakaran511@gmail.com) &nbsp; [Instagram](https://www.instagram.com/karan_chavda_511/)
 
-- 💬 Ask me about **web development**
+## Newest code
 
-- 📫 How to reach me "chavdakaran511@gmail.com**
-  
-<h3 align="left">👋 Connect with me:</h3>
-<div align="left">
-  <a href="="www.linkedin.com/in/karan-chavda-6598052a7/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/karan_chavda_511/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://discord.gg/karan511_" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  />
-  </a>
-</div>
-<hr>
-<h3 align="left">Languages and Tools:</h3>
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=redux" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=c" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-</div>
+<a href="https://github.com/KaranChavda511?tab=repositories">
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/road-phone.svg">
+    <img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/road.svg" width="100%" alt="A small red car drives past three signs with my newest public projects and the day of the last change. Opens all my repositories.">
+  </picture>
+</a>
 
+## Projects
 
+<!-- projects:start (written by build.mjs) -->
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/erdloom"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-erdloom.webp" width="418" alt="Erdloom: Draw a database with your team, live, and let Claude or ChatGPT help safely."></a>
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/chat-bridge"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-chat-bridge.webp" width="418" alt="Chat Bridge: Moves a chat between Claude Code and Codex, so work never stops at a usage limit."></a>
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/reel-engine"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-reel-engine.webp" width="418" alt="Reel Engine: Turns a raw video of someone talking into a captioned Instagram reel. One button."></a>
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/code-wars"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-code-wars.webp" width="418" alt="Code Wars: Two friends, one coding problem, a live race."></a>
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/learnindia"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-learnindia.webp" width="418" alt="LearnIndia: Pay for a course, and it opens once the server has checked the payment."></a>
+<a href="https://karan-portfolio-six-rosy.vercel.app/work/flipone"><img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/work-flipone.webp" width="418" alt="flipONE: One marketplace, three roles. A seller only ever sees their own stock."></a>
+<!-- projects:end -->
+
+## What I work with
+
+<picture>
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/tech-phone.svg">
+  <img src="https://raw.githubusercontent.com/KaranChavda511/KaranChavda511/output/tech.svg" width="100%" alt="AI, frontend, 3D and animation, backend, databases, languages, cloud and Shopify, with the tools I use in each. The same list is on my portfolio.">
+</picture>
+
+## Ask your own AI about me
+
+<picture>
+  <source media="(max-width: 700px)" srcset="art/robot-phone.webp 2x">
+  <source srcset="art/robot.webp 2x">
+  <img align="right" src="art/robot.webp" alt="">
+</picture>
+
+My portfolio has an MCP server. Add this address to Claude or ChatGPT as a connector, then ask what I have built or whether I fit a job:
+
+```
+https://karan-portfolio-six-rosy.vercel.app/mcp
+```
+
+<sub>This page updates itself once a day: projects and tools from my portfolio, the newest code from GitHub.</sub>
